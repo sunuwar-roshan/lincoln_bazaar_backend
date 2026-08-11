@@ -103,4 +103,11 @@ python manage.py migrate
 python manage.py runserver
 ```
 
+Login Credentials or sign up new user
+```bash
+username: backendtest@student.com
+password: test1234
+```
+
 > Make sure the virtual environment is activated whenever you work on the backend.
+
